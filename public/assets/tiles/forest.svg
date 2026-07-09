@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="forest tile">
+  <rect width="160" height="160" fill="#263125"/>
+  <path d="M20 138 55 34l35 104H20ZM75 145l31-93 34 93H75Z" fill="#5f9b73"/>
+  <path d="M55 138h15v22H55zM108 145h14v15h-14z" fill="#6b4b2f"/>
+  <path d="M0 142h160v18H0z" fill="#3f5f3d"/>
+</svg>

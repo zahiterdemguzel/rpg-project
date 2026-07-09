@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="cavern tile">
+  <rect width="160" height="160" fill="#1d1b1b"/>
+  <path d="M15 145c5-67 27-103 65-103s60 36 65 103H15Z" fill="#454036"/>
+  <path d="M48 145c3-41 13-62 32-62s29 21 32 62H48Z" fill="#10100f"/>
+  <path d="m43 30 12 30 12-30M93 32l10 26 13-26" fill="#726d64"/>
+  <circle cx="80" cy="105" r="10" fill="#4d9aa0"/>
+</svg>

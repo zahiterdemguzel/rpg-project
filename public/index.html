@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Echoes of the Shattered Asterism</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div>
+        <p class="eyebrow">AI-hosted multiplayer tabletop</p>
+        <h1>Echoes of the Shattered Asterism</h1>
+      </div>
+      <div class="header-controls" aria-label="Session controls">
+        <div class="room-pill" id="roomStatus">Room table</div>
+        <button class="header-button" id="copyRoomLinkButton" type="button">Copy Link</button>
+        <button class="header-button" id="newRoomButton" type="button">New Room</button>
+        <div class="connection-pill" id="connectionStatus">Connecting</div>
+      </div>
+    </header>
+
+    <main class="app-shell">
+      <section class="table-panel hero-selection-panel" aria-labelledby="heroSelectionTitle">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">Claim a precreated hero</p>
+            <h2 id="heroSelectionTitle">Party Seats</h2>
+          </div>
+          <div class="round-counter" id="roundCounter">Round 1</div>
+        </div>
+        <div class="hero-grid" id="heroGrid"></div>
+      </section>
+
+      <section class="table-panel scene-panel" aria-labelledby="sceneTitle">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow" id="hostSource">Host</p>
+            <h2 id="sceneTitle">Current Scene</h2>
+          </div>
+          <button class="icon-text-button" id="refreshHostButton" type="button">
+            <span class="button-icon">AI</span>
+            Refresh
+          </button>
+        </div>
+        <p class="host-narration" id="hostNarration">Waiting for the table.</p>
+        <p class="host-notes" id="hostNotes"></p>
+        <div class="action-list" id="actionList"></div>
+      </section>
+
+      <section class="table-panel map-panel" aria-labelledby="mapTitle">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">Shared tactical map</p>
+            <h2 id="mapTitle">Asterfall Grid</h2>
+          </div>
+          <div class="position-pill" id="positionPill">0,0</div>
+        </div>
+        <div class="map-grid" id="mapGrid" aria-label="Discovered map tiles"></div>
+      </section>
+
+      <section class="table-panel tile-panel" aria-labelledby="tileTitle">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">Current location</p>
+            <h2 id="tileTitle">Tile Details</h2>
+          </div>
+        </div>
+        <div class="tile-detail" id="tileDetail"></div>
+      </section>
+
+      <section class="table-panel objective-panel" aria-labelledby="objectiveTitle">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">Campaign state</p>
+            <h2 id="objectiveTitle">Objectives</h2>
+          </div>
+        </div>
+        <div class="resource-grid" id="resourceGrid"></div>
+        <div class="objective-list" id="objectiveList"></div>
+      </section>
+
+      <section class="table-panel character-panel" aria-labelledby="characterTitle">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">Character properties</p>
+            <h2 id="characterTitle">Sheets</h2>
+          </div>
+        </div>
+        <div class="character-list" id="characterList"></div>
+      </section>
+
+      <section class="table-panel dice-panel" aria-labelledby="diceTitle">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">Server dice tray</p>
+            <h2 id="diceTitle">Dice</h2>
+          </div>
+        </div>
+        <div class="dice-buttons" id="diceButtons"></div>
+        <div class="dice-log" id="diceLog"></div>
+      </section>
+
+      <section class="table-panel rules-panel" aria-labelledby="rulesTitle">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">Table rules</p>
+            <h2 id="rulesTitle">Rules Codex</h2>
+          </div>
+        </div>
+        <div class="rules-tabs" role="tablist" aria-label="Rules sections">
+          <button class="rules-tab is-active" type="button" data-rules-section="dice">Dice</button>
+          <button class="rules-tab" type="button" data-rules-section="checks">Checks</button>
+          <button class="rules-tab" type="button" data-rules-section="combat">Combat</button>
+          <button class="rules-tab" type="button" data-rules-section="host">Host</button>
+        </div>
+        <div class="rules-content" id="rulesContent"></div>
+      </section>
+
+      <section class="table-panel log-panel" aria-labelledby="logTitle">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">Consequences</p>
+            <h2 id="logTitle">Table Log</h2>
+          </div>
+        </div>
+        <div class="event-log" id="eventLog"></div>
+      </section>
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script type="module" src="/client.js"></script>
+  </body>
+</html>

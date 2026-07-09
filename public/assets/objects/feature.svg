@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="landmark marker">
+  <rect width="120" height="120" rx="14" fill="#222b30"/>
+  <path d="M60 12 92 98H28L60 12Z" fill="#4d9aa0" stroke="#c7bead" stroke-width="6"/>
+  <path d="M60 32v44M45 62h30" stroke="#f0c15c" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="60" cy="88" r="7" fill="#d19a4a"/>
+</svg>

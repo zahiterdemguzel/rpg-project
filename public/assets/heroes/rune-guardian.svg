@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Rune Guardian placeholder">
+  <rect width="120" height="120" rx="12" fill="#22352a"/>
+  <circle cx="60" cy="38" r="22" fill="#c9b28a"/>
+  <path d="M22 108c5-28 21-44 38-44s33 16 38 44H22Z" fill="#5f9b73"/>
+  <path d="M33 30h54l-8 22H41l-8-22Z" fill="#3f3b34"/>
+  <path d="M35 79h50v14H35z" fill="#d19a4a"/>
+</svg>

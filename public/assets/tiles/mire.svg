@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="mire tile">
+  <rect width="160" height="160" fill="#1f3434"/>
+  <path d="M0 98c30-20 52 16 82-2 33-20 48 10 78-8v72H0V98Z" fill="#4d9aa0"/>
+  <path d="M18 130c24-12 44 8 70-4 24-11 39 5 54-2" fill="none" stroke="#b8d8c2" stroke-width="5"/>
+  <path d="M38 70h12v54H38zM112 62h12v60h-12z" fill="#6b4b2f"/>
+  <path d="M27 70h34M101 62h34" stroke="#5f9b73" stroke-width="12" stroke-linecap="round"/>
+</svg>

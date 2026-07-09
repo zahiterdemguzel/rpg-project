@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Cinder Adept placeholder">
+  <rect width="120" height="120" rx="12" fill="#351e1a"/>
+  <circle cx="60" cy="38" r="20" fill="#cfa17a"/>
+  <path d="M26 108c5-30 19-46 34-46s29 16 34 46H26Z" fill="#8c3f37"/>
+  <path d="M60 12c18 18 14 35 0 47-14-12-18-29 0-47Z" fill="#d19a4a"/>
+  <path d="M42 73h36l-8 26H50l-8-26Z" fill="#4d2521"/>
+</svg>

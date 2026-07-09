@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="placeholder die">
+  <path d="M60 8 110 37 100 92 60 114 20 92 10 37 60 8Z" fill="#d19a4a" stroke="#4b3320" stroke-width="6"/>
+  <path d="M60 8 60 114M10 37 100 92M110 37 20 92" stroke="#6e4a25" stroke-width="4" opacity=".65"/>
+  <text x="60" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#18140f">20</text>
+</svg>

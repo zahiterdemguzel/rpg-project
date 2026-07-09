@@ -1,0 +1,20 @@
+{
+  "name": "ai-hosted-tabletop-rpg",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A multiplayer, AI-hosted, option-driven tabletop fantasy RPG prototype.",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "test": "node scripts/smokeTest.js",
+    "check": "node --check server/index.js && node --check server/environment.js && node --check server/ai/aiProviderFactory.js && node --check server/ai/openAiCompatibleHostProvider.js && node --check server/ai/proceduralHostProvider.js && node --check server/game/aiDungeonMasterInstructions.js && node --check server/game/campaignData.js && node --check server/game/gameEngine.js && node --check server/game/rules.js && node --check server/game/rulesReference.js && node --check server/game/worldGenerator.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

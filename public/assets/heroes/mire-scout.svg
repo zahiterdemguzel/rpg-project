@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Mire Scout placeholder">
+  <rect width="120" height="120" rx="12" fill="#20342f"/>
+  <circle cx="60" cy="38" r="20" fill="#b99670"/>
+  <path d="M25 108c6-27 19-43 35-43s29 16 35 43H25Z" fill="#486b48"/>
+  <path d="M30 36c15-23 45-24 60 0-14-6-46-6-60 0Z" fill="#7a5f38"/>
+  <path d="M24 83h72" stroke="#d19a4a" stroke-width="8" stroke-linecap="round"/>
+</svg>

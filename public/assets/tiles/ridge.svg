@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="ridge tile">
+  <rect width="160" height="160" fill="#2d2d2b"/>
+  <path d="M0 145 38 64l25 42 36-75 61 114H0Z" fill="#77736c"/>
+  <path d="M38 64 51 86 64 106 99 31l20 37" fill="none" stroke="#c7bead" stroke-width="7"/>
+  <path d="M0 145h160v15H0z" fill="#454036"/>
+</svg>

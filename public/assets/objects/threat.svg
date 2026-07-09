@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="threat marker">
+  <rect width="120" height="120" rx="14" fill="#351d1b"/>
+  <path d="M60 14 100 38v45l-40 23-40-23V38L60 14Z" fill="#bd5b52" stroke="#f0c15c" stroke-width="5"/>
+  <path d="M39 48h42M44 72h32M52 40l-8 40M76 40l-8 40" stroke="#fff4f2" stroke-width="7" stroke-linecap="round"/>
+</svg>

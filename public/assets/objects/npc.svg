@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="npc marker">
+  <rect width="120" height="120" rx="14" fill="#173236"/>
+  <circle cx="60" cy="36" r="22" fill="#d7c0a0"/>
+  <path d="M24 104c5-31 20-48 36-48s31 17 36 48H24Z" fill="#4d9aa0"/>
+  <path d="M40 72h40" stroke="#f0c15c" stroke-width="7" stroke-linecap="round"/>
+</svg>

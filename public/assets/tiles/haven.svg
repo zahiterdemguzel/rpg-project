@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="haven tile">
+  <rect width="160" height="160" fill="#253126"/>
+  <path d="M0 120h160v40H0z" fill="#5f9b73"/>
+  <path d="M35 100 80 52l45 48v40H35v-40Z" fill="#d19a4a"/>
+  <path d="M61 140V96h38v44" fill="#302d27"/>
+  <circle cx="80" cy="31" r="14" fill="#f0c15c"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="ruin tile">
+  <rect width="160" height="160" fill="#292824"/>
+  <path d="M22 130h116v18H22zM35 55h20v75H35zM70 35h20v95H70zM105 70h20v60h-20z" fill="#7e7a70"/>
+  <path d="M25 52h36v14H25zM65 28h32v14H65zM99 65h33v14H99z" fill="#b9b2a1"/>
+  <path d="m40 36 22-15M108 45l18-20" stroke="#d19a4a" stroke-width="6"/>
+</svg>
